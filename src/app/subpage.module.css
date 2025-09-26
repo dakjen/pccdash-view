@@ -1,0 +1,81 @@
+.main {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 6rem;
+  width: 80%;
+  max-width: 1200px;
+  text-align: center;
+  margin: 0 auto;
+}
+
+.title {
+  font-family: var(--font-fraunces);
+  font-size: 4rem;
+  color: var(--accent-1);
+  margin-bottom: 2rem;
+}
+
+.narrative {
+  font-family: var(--font-montserrat), sans-serif;
+  font-size: 1.5rem;
+  color: var(--accent-1);
+  margin-bottom: 4rem;
+  line-height: 1.6;
+}
+
+.buttonContainer {
+  display: flex;
+  flex-direction: column; /* Stack buttons vertically */
+  align-items: stretch;   /* Stretch buttons to fill container width */
+  gap: 1rem;              /* Space between buttons */
+  width: 100%;
+}
+
+.button {
+  padding: 1rem 1.5rem; /* Adjusted padding */
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 1.2rem; /* Keep font size */
+  transition: background-color 0.3s ease;
+  color: var(--accent-white);
+  text-decoration: none; /* For Link component */
+}
+
+.homeLink {
+  position: absolute;
+  top: 2rem;
+  left: 2rem;
+  font-size: 1rem;
+  color: var(--accent-1);
+  text-decoration: underline;
+  padding: 0.5rem 1rem;
+  border-radius: 5px;
+  background-color: rgba(255, 255, 255, 0.2);
+}
+
+.homeLink:hover {
+  color: var(--accent-3);
+  background-color: rgba(255, 255, 255, 0.3);
+}
+
+.buttonLogin {
+  background-color: var(--accent-1);
+}
+
+.buttonLogin:hover {
+  background-color: #555; /* Slightly lighter shade of accent-1 for hover */
+}
+
+.buttonStart {
+  background-color: var(--accent-2);
+}
+
+.buttonStart:hover {
+  background-color: var(--accent-3);
+}
+

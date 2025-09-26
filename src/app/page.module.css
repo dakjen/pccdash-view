@@ -1,0 +1,85 @@
+.main {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-height: 100vh;
+  padding: 6rem;
+  width: 80%;
+  max-width: 1200px;
+  text-align: center;
+  margin: 0 auto;
+}
+
+.title {
+  font-family: var(--font-fraunces);
+  font-size: 4.5rem; /* Increased font size */
+  color: var(--accent-1);
+  margin-bottom: 1.5rem;
+}
+
+.description {
+  font-size: 2rem; /* Increased font size */
+  color: var(--accent-1);
+  margin-bottom: 3rem;
+}
+
+.buttonContainer {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+  width: 100%; /* Ensure container takes full width to allow 2x2 */
+  text-align: center;
+}
+
+.button {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: calc(50% - 0.5rem); /* 2 buttons per row with gap */
+  aspect-ratio: 1 / 1; /* Make buttons square */
+  padding: 2rem; /* Adjust padding for square shape */
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 1.5rem; /* Increased font size */
+  transition: background-color 0.3s ease;
+  color: var(--accent-white);
+}
+
+.buttonOne {
+  background-color: #680f10;
+  font-weight: bold;
+}
+
+.buttonOne:hover {
+  background-color: #821314; /* Slightly lighter for hover */
+}
+
+.buttonTwo {
+  background-color: #421617;
+  font-weight: bold;
+}
+
+.buttonTwo:hover {
+  background-color: #5e2021; /* Slightly lighter for hover */
+}
+
+.buttonThree {
+  background-color: #606060;
+  font-weight: bold;
+}
+
+.buttonThree:hover {
+  background-color: #7a7a7a; /* Slightly lighter for hover */
+}
+
+.buttonFour {
+  background-color: #b00d0f;
+}
+
+.buttonFour:hover {
+  background-color: #c91012; /* Slightly lighter for hover */
+}
